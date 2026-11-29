@@ -1,5 +1,22 @@
 [
   {
+    "title": "Hugging Face Community",
+    "platform": "Discord",
+    "category": "Llm Hackers",
+    "memberCount": "240,000+ members",
+    "description": "The center of open-source machine learning and AI spaces, transformers, pipeline optimization, and model checkpoints.",
+    "joinUrl": "https://discuss.huggingface.co",
+    "tags": [
+      "huggingface",
+      "transformers",
+      "spaces",
+      "discord"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29",
+    "featured": true
+  },
+  {
     "title": "r/PromptEngineering Forum",
     "platform": "Reddit",
     "category": "Chatgpt Prompts",
@@ -12,7 +29,7 @@
       "chain-of-thought",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26",
     "featured": true
   },
@@ -1006,21 +1023,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "title": "Hugging Face Community",
-    "platform": "Discord",
-    "category": "Llm Hackers",
-    "memberCount": "240,000+ members",
-    "description": "The center of open-source machine learning and AI spaces, transformers, pipeline optimization, and model checkpoints.",
-    "joinUrl": "https://discuss.huggingface.co",
-    "tags": [
-      "huggingface",
-      "transformers",
-      "spaces",
-      "discord"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/ArtificialIntelligence Hub",
