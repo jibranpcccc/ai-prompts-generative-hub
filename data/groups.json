@@ -1,5 +1,22 @@
 [
   {
+    "title": "Civitai Creators Discord",
+    "platform": "Discord",
+    "category": "Stable Diffusion",
+    "memberCount": "180,000+ members",
+    "description": "Largest community for AI model creators, sharing LoRA weights, checkpoints, negative prompts, and text-to-image prompts.",
+    "joinUrl": "https://discord.gg/civitai",
+    "tags": [
+      "civitai",
+      "lora",
+      "checkpoints",
+      "discord"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07",
+    "featured": true
+  },
+  {
     "title": "r/MachineLearning Research",
     "platform": "Reddit",
     "category": "Llm Hackers",
@@ -12,7 +29,7 @@
       "attention",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06",
     "featured": true
   },
@@ -1074,21 +1091,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "title": "Civitai Creators Discord",
-    "platform": "Discord",
-    "category": "Stable Diffusion",
-    "memberCount": "180,000+ members",
-    "description": "Largest community for AI model creators, sharing LoRA weights, checkpoints, negative prompts, and text-to-image prompts.",
-    "joinUrl": "https://discord.gg/civitai",
-    "tags": [
-      "civitai",
-      "lora",
-      "checkpoints",
-      "discord"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/ClaudeAI Community",
