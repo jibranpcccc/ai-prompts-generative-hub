@@ -1,5 +1,22 @@
 [
   {
+    "title": "Midjourney AI Art Telegram",
+    "platform": "Telegram",
+    "category": "Midjourney",
+    "memberCount": "210,000+ members",
+    "description": "Global Telegram channel showcasing curated Midjourney creations, seed parameters, style references, and prompt formulas.",
+    "joinUrl": "https://t.me/midjourney",
+    "tags": [
+      "midjourney",
+      "style-prompts",
+      "telegram",
+      "ai-art"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09",
+    "featured": true
+  },
+  {
     "title": "r/ClaudeAI Community",
     "platform": "Reddit",
     "category": "Chatgpt Prompts",
@@ -12,7 +29,7 @@
       "artifacts",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08",
     "featured": true
   },
@@ -1108,21 +1125,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "title": "Midjourney AI Art Telegram",
-    "platform": "Telegram",
-    "category": "Midjourney",
-    "memberCount": "210,000+ members",
-    "description": "Global Telegram channel showcasing curated Midjourney creations, seed parameters, style references, and prompt formulas.",
-    "joinUrl": "https://t.me/midjourney",
-    "tags": [
-      "midjourney",
-      "style-prompts",
-      "telegram",
-      "ai-art"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/OpenAI Developer Hub",
