@@ -1,5 +1,22 @@
 [
   {
+    "title": "r/OpenAI Developer Hub",
+    "platform": "Reddit",
+    "category": "Chatgpt Prompts",
+    "memberCount": "920,000+ members",
+    "description": "Community dedicated to OpenAI developments, Sora video prompting, Whisper transcription, and function calling workflows.",
+    "joinUrl": "https://www.reddit.com/r/OpenAI/",
+    "tags": [
+      "openai",
+      "sora",
+      "function-calling",
+      "reddit"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10",
+    "featured": true
+  },
+  {
     "title": "Midjourney AI Art Telegram",
     "platform": "Telegram",
     "category": "Midjourney",
@@ -12,7 +29,7 @@
       "telegram",
       "ai-art"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09",
     "featured": true
   },
@@ -1125,21 +1142,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "title": "r/OpenAI Developer Hub",
-    "platform": "Reddit",
-    "category": "Chatgpt Prompts",
-    "memberCount": "920,000+ members",
-    "description": "Community dedicated to OpenAI developments, Sora video prompting, Whisper transcription, and function calling workflows.",
-    "joinUrl": "https://www.reddit.com/r/OpenAI/",
-    "tags": [
-      "openai",
-      "sora",
-      "function-calling",
-      "reddit"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "Replicate AI Builders Discord",
