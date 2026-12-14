@@ -1,5 +1,22 @@
 [
   {
+    "title": "Replicate AI Builders Discord",
+    "platform": "Discord",
+    "category": "Llm Hackers",
+    "memberCount": "65,000+ members",
+    "description": "Cloud inference hub for running open-source models with API endpoints, Cog containers, and prompt tuning pipelines.",
+    "joinUrl": "https://discord.gg/replicate",
+    "tags": [
+      "replicate",
+      "cloud-ai",
+      "api-inference",
+      "discord"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14",
+    "featured": true
+  },
+  {
     "title": "r/OpenAI Developer Hub",
     "platform": "Reddit",
     "category": "Chatgpt Prompts",
@@ -12,7 +29,7 @@
       "function-calling",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10",
     "featured": true
   },
@@ -1142,21 +1159,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "title": "Replicate AI Builders Discord",
-    "platform": "Discord",
-    "category": "Llm Hackers",
-    "memberCount": "65,000+ members",
-    "description": "Cloud inference hub for running open-source models with API endpoints, Cog containers, and prompt tuning pipelines.",
-    "joinUrl": "https://discord.gg/replicate",
-    "tags": [
-      "replicate",
-      "cloud-ai",
-      "api-inference",
-      "discord"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/singularity Community",
