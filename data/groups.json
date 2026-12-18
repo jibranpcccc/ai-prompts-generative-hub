@@ -1,5 +1,22 @@
 [
   {
+    "title": "r/singularity Community",
+    "platform": "Reddit",
+    "category": "Llm Hackers",
+    "memberCount": "2,200,000+ members",
+    "description": "High-velocity forum tracking the exponential progression toward AGI, autonomous agents, reasoning models, and prompt automation.",
+    "joinUrl": "https://www.reddit.com/r/singularity/",
+    "tags": [
+      "singularity",
+      "agi",
+      "reasoning-models",
+      "reddit"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18",
+    "featured": true
+  },
+  {
     "title": "Replicate AI Builders Discord",
     "platform": "Discord",
     "category": "Llm Hackers",
@@ -12,7 +29,7 @@
       "api-inference",
       "discord"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14",
     "featured": true
   },
@@ -1159,21 +1176,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-12"
-  },
-  {
-    "title": "r/singularity Community",
-    "platform": "Reddit",
-    "category": "Llm Hackers",
-    "memberCount": "2,200,000+ members",
-    "description": "High-velocity forum tracking the exponential progression toward AGI, autonomous agents, reasoning models, and prompt automation.",
-    "joinUrl": "https://www.reddit.com/r/singularity/",
-    "tags": [
-      "singularity",
-      "agi",
-      "reasoning-models",
-      "reddit"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "ElevenLabs Generative Audio Discord",
